@@ -1,0 +1,1 @@
+g++ ctiBlt.cxx -Oz -s -o ctiBlt.exe
